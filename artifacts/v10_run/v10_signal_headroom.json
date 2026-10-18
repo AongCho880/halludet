@@ -1,0 +1,234 @@
+{
+  "claim_fingerprint": "50969e4c19109119",
+  "architecture": [
+    384,
+    4,
+    8,
+    "concat"
+  ],
+  "budget": {
+    "epochs": 12,
+    "patience": 3
+  },
+  "baseline_level": "auroc0.50",
+  "levels": {
+    "auroc0.50": {
+      "target_auroc": 0.5,
+      "n": 2,
+      "tok_f1_mean": 0.6355638416308205,
+      "tok_f1_sd": 0.003772467005826647,
+      "tok_f1_values": [
+        0.638231378632443,
+        0.6328963046291979
+      ],
+      "ap_mean": 0.5873811528016043,
+      "max_f1_mean": 0.6256957094178415,
+      "span_f1_ex_mean": 0.12417132919461998,
+      "delta_tok_vs_baseline": 0.0,
+      "delta_ap_vs_baseline": 0.0,
+      "realised_channel_auroc": [
+        0.500159597768471,
+        0.500159597768471
+      ],
+      "tost_vs_baseline_tok": {
+        "diff": 0.0,
+        "se": 0.003772467005826647,
+        "df": 2.0,
+        "delta": 0.01,
+        "p_lower": 0.05885541804787615,
+        "p_upper": 0.05885541804787615,
+        "p_tost": 0.05885541804787615,
+        "ci_1m2a": [
+          -0.0062051560370887235,
+          0.0062051560370887235
+        ],
+        "verdict": "inconclusive"
+      }
+    },
+    "auroc0.60": {
+      "target_auroc": 0.6,
+      "n": 2,
+      "tok_f1_mean": 0.6966925758078438,
+      "tok_f1_sd": 0.015253481994904616,
+      "tok_f1_values": [
+        0.7074784163631478,
+        0.6859067352525399
+      ],
+      "ap_mean": 0.6869518234479941,
+      "max_f1_mean": 0.694348203799469,
+      "span_f1_ex_mean": 0.18503099106830567,
+      "delta_tok_vs_baseline": 0.06112873417702336,
+      "delta_ap_vs_baseline": 0.0995706706463898,
+      "realised_channel_auroc": [
+        0.595214635515132,
+        0.595214635515132
+      ],
+      "tost_vs_baseline_tok": {
+        "diff": 0.06112873417702336,
+        "se": 0.011110810507765172,
+        "df": 1.1218768166191686,
+        "delta": 0.01,
+        "p_lower": 0.04037613008752804,
+        "p_upper": 0.9420726916621762,
+        "p_tost": 0.9420726916621762,
+        "ci_1m2a": [
+          0.04285307721495528,
+          0.07940439113909144
+        ],
+        "verdict": "different"
+      }
+    },
+    "auroc0.70": {
+      "target_auroc": 0.7,
+      "n": 2,
+      "tok_f1_mean": 0.8190919807451512,
+      "tok_f1_sd": 0.004862697184806625,
+      "tok_f1_values": [
+        0.8225304268993847,
+        0.8156535345909177
+      ],
+      "ap_mean": 0.8706598977153026,
+      "max_f1_mean": 0.8098241744567274,
+      "span_f1_ex_mean": 0.20760094422533104,
+      "delta_tok_vs_baseline": 0.18352813911433075,
+      "delta_ap_vs_baseline": 0.2832787449136983,
+      "realised_channel_auroc": [
+        0.6971184075591785,
+        0.6971184075591785
+      ],
+      "tost_vs_baseline_tok": {
+        "diff": 0.18352813911433075,
+        "se": 0.004351857719478943,
+        "df": 1.8836367076077167,
+        "delta": 0.01,
+        "p_lower": 0.00036497602215911594,
+        "p_upper": 0.9995518435186247,
+        "p_tost": 0.9995518435186247,
+        "ci_1m2a": [
+          0.17636997016046904,
+          0.19068630806819245
+        ],
+        "verdict": "different"
+      }
+    },
+    "auroc0.78": {
+      "target_auroc": 0.78,
+      "n": 2,
+      "tok_f1_mean": 0.8634831813681874,
+      "tok_f1_sd": 0.01647813310718085,
+      "tok_f1_values": [
+        0.8751349810295694,
+        0.8518313817068052
+      ],
+      "ap_mean": 0.925181138647641,
+      "max_f1_mean": 0.865639371203635,
+      "span_f1_ex_mean": 0.20172721429434878,
+      "delta_tok_vs_baseline": 0.2279193397373669,
+      "delta_ap_vs_baseline": 0.33779998584603665,
+      "realised_channel_auroc": [
+        0.7803055522856339,
+        0.7803055522856339
+      ],
+      "tost_vs_baseline_tok": {
+        "diff": 0.2279193397373669,
+        "se": 0.011953250143957088,
+        "df": 1.1045378299910567,
+        "delta": 0.01,
+        "p_lower": 0.011967037803963326,
+        "p_upper": 0.9868168168639544,
+        "p_tost": 0.9868168168639544,
+        "ci_1m2a": [
+          0.20825799288422087,
+          0.2475806865905129
+        ],
+        "verdict": "different"
+      }
+    },
+    "auroc0.85": {
+      "target_auroc": 0.85,
+      "n": 2,
+      "tok_f1_mean": 0.8001559736625178,
+      "tok_f1_sd": 0.14923165979055306,
+      "tok_f1_values": [
+        0.6946332550568939,
+        0.9056786922681417
+      ],
+      "ap_mean": 0.864909614484202,
+      "max_f1_mean": 0.8003134386858026,
+      "span_f1_ex_mean": 0.09693830909447526,
+      "delta_tok_vs_baseline": 0.1645921320316973,
+      "delta_ap_vs_baseline": 0.2775284616825977,
+      "realised_channel_auroc": [
+        0.8467413680257958,
+        0.8467413680257958
+      ],
+      "tost_vs_baseline_tok": {
+        "diff": 0.1645921320316973,
+        "se": 0.10555642991109879,
+        "df": 1.0012780821806266,
+        "delta": 0.01,
+        "p_lower": 0.17297654200660753,
+        "p_upper": 0.8094125370897027,
+        "p_tost": 0.8094125370897027,
+        "ci_1m2a": [
+          -0.009032744555622474,
+          0.3382170086190171
+        ],
+        "verdict": "inconclusive"
+      }
+    },
+    "auroc0.95": {
+      "target_auroc": 0.95,
+      "n": 2,
+      "tok_f1_mean": 0.780046185954042,
+      "tok_f1_sd": 0.05853983865675314,
+      "tok_f1_values": [
+        0.7386522690702854,
+        0.8214401028377984
+      ],
+      "ap_mean": 0.9094616659813821,
+      "max_f1_mean": 0.8370113037958908,
+      "span_f1_ex_mean": 0.06796426022933467,
+      "delta_tok_vs_baseline": 0.1444823443232215,
+      "delta_ap_vs_baseline": 0.3220805131797778,
+      "realised_channel_auroc": [
+        0.9506973568138762,
+        0.9506973568138762
+      ],
+      "tost_vs_baseline_tok": {
+        "diff": 0.1444823443232215,
+        "se": 0.041479779515257435,
+        "df": 1.0083055876108005,
+        "delta": 0.01,
+        "p_lower": 0.08269259817483246,
+        "p_upper": 0.9055906186026915,
+        "p_tost": 0.9055906186026915,
+        "ci_1m2a": [
+          0.07625417854240289,
+          0.21271051010404007
+        ],
+        "verdict": "different"
+      }
+    }
+  },
+  "real_feature_best_auroc_reference": 0.7594213423557448,
+  "real_feature_best_name": "lookback_decay",
+  "real_feature_reference_source": "v10_real_feature_auroc.json (train split, Cell CV-R)",
+  "diagnostic_only": true,
+  "internal_validity": {
+    "status": "ok",
+    "injected_null_tok_f1": 0.6355638416308205,
+    "uninjected_reference_tok_f1": 0.6366376688724836,
+    "difference": -0.0010738272416631611,
+    "passes": true
+  },
+  "h2_verdict": {
+    "status": "supported",
+    "why": "at a channel AUROC of 0.78 \u2014 the configured level nearest the best real feature (lookback_decay, 0.7594 on train) \u2014 the frozen architecture gains +0.2279 TokF1, beyond the 0.01 margin. The readout can exploit better signal at the quality the real features supply, so the plateau is a property of the features.",
+    "delta_at_match": 0.2279193397373669,
+    "delta_at_top": 0.1444823443232215,
+    "match_level": 0.78,
+    "monotone": false,
+    "monotone_note": "not required for H2; the upper levels are reported with their spread (Cell CV-S1b)"
+  }
+}

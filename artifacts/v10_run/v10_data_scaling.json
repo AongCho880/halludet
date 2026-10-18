@@ -1,0 +1,58 @@
+{
+  "claim_fingerprint": "50969e4c19109119",
+  "nested": true,
+  "fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "rows": {
+    "0.25": {
+      "fraction": 0.25,
+      "n_train": 1101,
+      "n_seeds": 2,
+      "tok_f1_mean": 0.6294873167262172,
+      "tok_f1_sd": 0.0025618142774033953,
+      "ap_mean": 0.6024815247465174,
+      "span_f1_ex_mean": 0.08018881088847436,
+      "increment_tok_f1": null
+    },
+    "0.50": {
+      "fraction": 0.5,
+      "n_train": 2202,
+      "n_seeds": 2,
+      "tok_f1_mean": 0.6275998371126981,
+      "tok_f1_sd": 0.012284713902051467,
+      "ap_mean": 0.5986565418392,
+      "span_f1_ex_mean": 0.0872841316196599,
+      "increment_tok_f1": -0.001887479613519094
+    },
+    "0.75": {
+      "fraction": 0.75,
+      "n_train": 3304,
+      "n_seeds": 2,
+      "tok_f1_mean": 0.6308104821805617,
+      "tok_f1_sd": 0.002886800365257611,
+      "ap_mean": 0.5885906541217543,
+      "span_f1_ex_mean": 0.10484568118236993,
+      "increment_tok_f1": 0.0032106450678636156
+    },
+    "1.00": {
+      "fraction": 1.0,
+      "n_train": 4405,
+      "n_seeds": 2,
+      "tok_f1_mean": 0.6377992678576361,
+      "tok_f1_sd": 0.003613095764836705,
+      "ap_mean": 0.598910659248777,
+      "span_f1_ex_mean": 0.13293463462593436,
+      "increment_tok_f1": 0.006988785677074394
+    }
+  },
+  "final_increment_tok_f1": 0.006988785677074394,
+  "data_bound": false,
+  "data_bound_scope": "token",
+  "span_f1_ex_gain_smallest_to_full": 0.05274582373745999,
+  "span_data_sensitive": true,
+  "n_seeds_per_fraction": 2
+}

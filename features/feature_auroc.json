@@ -1,0 +1,68 @@
+{
+  "split": "val",
+  "table": [
+    {
+      "feature": "attn_out_norm",
+      "best_column_auroc": 0.7287872136995903,
+      "best_column_raw": 0.7287872136995903,
+      "best_column_index": 410,
+      "best_column_location": "layer 12, head 26",
+      "column_mean_auroc": 0.5920650179137668,
+      "median_column_auroc": 0.5345952364367316
+    },
+    {
+      "feature": "attn_entropy",
+      "best_column_auroc": 0.7234806599103879,
+      "best_column_raw": 0.7234806599103879,
+      "best_column_index": 325,
+      "best_column_location": "layer 10, head 5",
+      "column_mean_auroc": 0.5938414485757403,
+      "median_column_auroc": 0.5377193893399589
+    },
+    {
+      "feature": "attn_val_norm",
+      "best_column_auroc": 0.7066588862285667,
+      "best_column_raw": 0.7066588862285667,
+      "best_column_index": 427,
+      "best_column_location": "layer 13, head 11",
+      "column_mean_auroc": 0.5163221227682522,
+      "median_column_auroc": 0.536209339865592
+    },
+    {
+      "feature": "lookback_decay",
+      "best_column_auroc": 0.7831046929561245,
+      "best_column_raw": 0.21689530704387544,
+      "best_column_index": 454,
+      "best_column_location": "layer 14, head 6",
+      "column_mean_auroc": 0.7460674665405074,
+      "median_column_auroc": 0.6871297201908922
+    },
+    {
+      "feature": "attn_step_div",
+      "best_column_auroc": 0.7221879532106044,
+      "best_column_raw": 0.2778120467893956,
+      "best_column_index": 501,
+      "best_column_location": "layer 15, head 21",
+      "column_mean_auroc": 0.5497350857516425,
+      "median_column_auroc": 0.5165699895398337
+    },
+    {
+      "feature": "rollout_influence",
+      "best_column_auroc": 0.5504400060233453,
+      "best_column_raw": 0.4495599939766547,
+      "best_column_index": 0,
+      "best_column_location": "single column",
+      "column_mean_auroc": 0.5504400060233453,
+      "median_column_auroc": 0.5504400060233453
+    },
+    {
+      "feature": "attn_head_div",
+      "best_column_auroc": 0.7245317812494745,
+      "best_column_raw": 0.2754682187505256,
+      "best_column_index": 14,
+      "best_column_location": "layer 14",
+      "column_mean_auroc": 0.6406239413950152,
+      "median_column_auroc": 0.5690539798576773
+    }
+  ]
+}

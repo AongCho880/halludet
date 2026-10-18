@@ -1,0 +1,36 @@
+{
+  "claim_fingerprint": "50969e4c19109119",
+  "trivial_all_positive_f1": 0.18551353103881496,
+  "val_token_prevalence": 0.10224023943536138,
+  "reference_tok_f1": 0.6366376688724836,
+  "controls": {
+    "permuted_across": {
+      "tok_f1": 0.0013046314323113106,
+      "auroc": 0.5564947399849336,
+      "ap": 0.12300931481779598,
+      "span_f1_ex": 0.0,
+      "above_trivial_floor": -0.18420889960650366,
+      "plausible": true,
+      "gap_to_reference": 0.6353330374401723
+    },
+    "permuted_within": {
+      "tok_f1": 0.4273235714336189,
+      "auroc": 0.8026126000281034,
+      "ap": 0.40171756545963516,
+      "span_f1_ex": 0.0,
+      "above_trivial_floor": 0.24181004039480392,
+      "plausible": true,
+      "gap_to_reference": 0.20931409743886475
+    },
+    "noise_features": {
+      "tok_f1": 0.020891508845444853,
+      "auroc": 0.5221606348197971,
+      "ap": 0.11274686949527943,
+      "span_f1_ex": 0.0,
+      "above_trivial_floor": -0.1646220221933701,
+      "plausible": true,
+      "gap_to_reference": 0.6157461600270387
+    }
+  },
+  "response_level_share_of_signal": 0.5360166307127646
+}

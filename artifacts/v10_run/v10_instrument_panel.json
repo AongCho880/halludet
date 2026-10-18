@@ -1,0 +1,221 @@
+{
+  "protocol_fingerprint": "786d9a3d3ffb718a",
+  "claim_fingerprint": "50969e4c19109119",
+  "splits": {
+    "validation": {
+      "n_tokens": 89544,
+      "prevalence": 0.10224023943536138,
+      "trivial_all_positive_f1": 0.18551353103881496,
+      "auroc": 0.8987649486376862,
+      "ap": 0.621119683744838,
+      "ap_lift_over_prevalence": 6.075100050382061,
+      "max_f1_any_threshold": 0.6292561896214961,
+      "max_f1_threshold": 0.54588383436203,
+      "decoded_f1": 0.6410931835631616,
+      "decoding_headroom": -0.011836993941665486,
+      "operating_points": [
+        {
+          "target_recall": 0.5,
+          "recall": 0.5000546149645003,
+          "precision": 0.6810473073490033,
+          "threshold": 0.9297241568565369,
+          "f1": 0.5766832525036216
+        },
+        {
+          "target_recall": 0.6,
+          "recall": 0.6,
+          "precision": 0.6495979186376537,
+          "threshold": 0.7623375058174133,
+          "f1": 0.6238146612912385
+        },
+        {
+          "target_recall": 0.7,
+          "recall": 0.7000546149645003,
+          "precision": 0.5629336846728151,
+          "threshold": 0.2808607220649719,
+          "f1": 0.6240506329113924
+        },
+        {
+          "target_recall": 0.8,
+          "recall": 0.8,
+          "precision": 0.4075454899560403,
+          "threshold": 0.04065875709056854,
+          "f1": 0.5399985253999853
+        },
+        {
+          "target_recall": 0.9,
+          "recall": 0.9000546149645002,
+          "precision": 0.24487369985141158,
+          "threshold": 0.00442340737208724,
+          "f1": 0.38500175213176036
+        },
+        {
+          "target_recall": 0.95,
+          "recall": 0.9500819224467504,
+          "precision": 0.1626584882372742,
+          "threshold": 0.0006669904105365276,
+          "f1": 0.27776269779175783
+        }
+      ]
+    },
+    "test": {
+      "n_tokens": 146484,
+      "prevalence": 0.053432456787089376,
+      "trivial_all_positive_f1": 0.10144448548710072,
+      "auroc": 0.9128466710941247,
+      "ap": 0.5632188862182913,
+      "ap_lift_over_prevalence": 10.54076342516931,
+      "max_f1_any_threshold": 0.5709606370362004,
+      "max_f1_threshold": 0.42373377084732056,
+      "decoded_f1": 0.5837187198040465,
+      "decoding_headroom": -0.01275808276784618,
+      "operating_points": [
+        {
+          "target_recall": 0.5,
+          "recall": 0.5000638814360547,
+          "precision": 0.6299694189602446,
+          "threshold": 0.8464168310165405,
+          "f1": 0.5575498575498575
+        },
+        {
+          "target_recall": 0.6,
+          "recall": 0.6001022102976875,
+          "precision": 0.5339927239654388,
+          "threshold": 0.5564425587654114,
+          "f1": 0.5651206160139566
+        },
+        {
+          "target_recall": 0.7,
+          "recall": 0.7000127762872109,
+          "precision": 0.4613117790687884,
+          "threshold": 0.24566543102264404,
+          "f1": 0.5561307348761673
+        },
+        {
+          "target_recall": 0.8,
+          "recall": 0.8000511051488437,
+          "precision": 0.33374193892234716,
+          "threshold": 0.05844306945800781,
+          "f1": 0.471004136893569
+        },
+        {
+          "target_recall": 0.9,
+          "recall": 0.9000894340104766,
+          "precision": 0.1524198957183964,
+          "threshold": 0.005317514296621084,
+          "f1": 0.260694197750148
+        },
+        {
+          "target_recall": 0.95,
+          "recall": 0.9500447170052383,
+          "precision": 0.09662413264377973,
+          "threshold": 0.0009585749357938766,
+          "f1": 0.17540838591732028
+        }
+      ]
+    }
+  },
+  "per_annotation_type": {
+    "status": "ok",
+    "rows": [
+      {
+        "annotation_type": "Evident Baseless Info",
+        "gold_tokens": 5914,
+        "detected_tokens": 3820,
+        "recall": 0.6459249239093676
+      },
+      {
+        "annotation_type": "Subtle Baseless Info",
+        "gold_tokens": 1342,
+        "detected_tokens": 774,
+        "recall": 0.5767511177347243
+      },
+      {
+        "annotation_type": "Evident Conflict",
+        "gold_tokens": 571,
+        "detected_tokens": 13,
+        "recall": 0.02276707530647986
+      }
+    ],
+    "type_vocab": [
+      "<none>",
+      "Evident Baseless Info",
+      "Subtle Baseless Info",
+      "Evident Conflict",
+      "Subtle Conflict"
+    ],
+    "evident_recall": 0.5910562837316885,
+    "subtle_recall": 0.5767511177347243,
+    "evident_minus_subtle": 0.014305165996964186,
+    "type_recall_spread": 0.6231578486028878
+  },
+  "per_generator": {
+    "status": "ok",
+    "rows": [
+      {
+        "generator": "gpt-3.5-turbo-0613",
+        "records": 150,
+        "gold_tokens": 159,
+        "precision": 0.3873239436619718,
+        "recall": 0.34591194968553457,
+        "f1": 0.3654485049833887
+      },
+      {
+        "generator": "gpt-4-0613",
+        "records": 150,
+        "gold_tokens": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "generator": "llama-2-13b-chat",
+        "records": 150,
+        "gold_tokens": 1814,
+        "precision": 0.47561542034370646,
+        "recall": 0.5644983461962514,
+        "f1": 0.5162591378875725
+      },
+      {
+        "generator": "llama-2-70b-chat",
+        "records": 150,
+        "gold_tokens": 1927,
+        "precision": 0.6031413612565445,
+        "recall": 0.5978204462895693,
+        "f1": 0.6004691164972634
+      },
+      {
+        "generator": "llama-2-7b-chat",
+        "records": 150,
+        "gold_tokens": 2647,
+        "precision": 0.6030444964871194,
+        "recall": 0.583679637325274,
+        "f1": 0.5932040698790555
+      },
+      {
+        "generator": "mistral-7B-instruct",
+        "records": 150,
+        "gold_tokens": 1260,
+        "precision": 0.7459605026929982,
+        "recall": 0.6595238095238095,
+        "f1": 0.7000842459983151
+      }
+    ]
+  },
+  "variance": {
+    "seed_floors": {
+      "tok_f1": 0.008300694927389968,
+      "ap": 0.018918933778637632,
+      "auroc": 0.0037226938197932003,
+      "max_f1": 0.006643013773299541,
+      "span_f1_ex": 0.013793926032761684,
+      "boundary_f1": 0.0185907852703662,
+      "n": 18,
+      "n_cells": 6,
+      "source": "claim_arms_v10.db:A2_varcomp"
+    },
+    "ablation_condition_sd": 0.0124706808307393,
+    "condition_over_seed": 1.5023658789807521,
+    "architecture_grid_sd": 0.00747789543173904
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_hash_baseline": "2ba99582787a",
+  "schema_hash_final": "2ba99582787a",
+  "production_frozen": true,
+  "final_cfg": {
+    "sem_dim": 3520,
+    "struct_dim": 23,
+    "n_active_sem": 5,
+    "n_active_struct": 2,
+    "N_CLASSES": 3,
+    "USE_BIO_TAGS": true,
+    "USE_BIO_FOCAL_CE": true,
+    "USE_SEMANTIC_TOWER": true,
+    "USE_STRUCTURAL_TOWER": true,
+    "HYBRID_CRF_WEIGHT": 1.0,
+    "HYBRID_FOCAL_WEIGHT": 0.3261121300816649,
+    "USE_BOUNDARY_HEAD": true,
+    "BOUNDARY_LOSS_WEIGHT": 0.6857511340891271,
+    "lr": 2.2973534291601852e-05,
+    "MODEL_DIM": 384,
+    "N_ENC_LAYERS": 3,
+    "N_ENC_HEADS": 8,
+    "DROPOUT": 0.08715473514528545,
+    "weight_decay": 0.0002521769134561078,
+    "FUSION_TYPE": "gated",
+    "LOSS_MODE": "hybrid",
+    "FOCAL_GAMMA": 1.3530758574847759
+  },
+  "final_active_sem": [
+    "attn_out_norm",
+    "attn_entropy",
+    "attn_val_norm",
+    "lookback_decay",
+    "attn_step_div"
+  ],
+  "final_active_struct": [
+    "rollout_influence",
+    "attn_head_div"
+  ],
+  "feature_dims": {
+    "attn_out_norm": 704,
+    "attn_entropy": 704,
+    "attn_val_norm": 704,
+    "lookback_decay": 704,
+    "attn_step_div": 704,
+    "rollout_influence": 1,
+    "attn_head_div": 22
+  },
+  "decoding_strategy": "viterbi",
+  "test_metrics_single": {
+    "tok_f1_binary": 0.5837187198040465,
+    "tok_prec_binary": 0.5789143000753231,
+    "tok_rec_binary": 0.5886035518077694,
+    "tok_f1_bio": 0.5837187198040465,
+    "tok_prec_bio": 0.5789143000753231,
+    "tok_rec_bio": 0.5886035518077694,
+    "span_f1_ex": 0.18461538411457556,
+    "span_f1_rel": 0.41758241708058447,
+    "boundary_f1": 0.23296703246601133,
+    "fragmentation": 0.9956140350877193,
+    "ece": 0.029702269592134956,
+    "brier": 0.04068493604816701
+  },
+  "test_metrics_ensemble": {
+    "tok_f1_binary": 0.613320439486874,
+    "tok_prec_binary": 0.5819474710401902,
+    "tok_rec_binary": 0.6482688130828352,
+    "tok_f1_bio": 0.613320439486874,
+    "tok_prec_bio": 0.5819474710401902,
+    "tok_rec_bio": 0.6482688130828352,
+    "span_f1_ex": 0.17753623139853758,
+    "span_f1_rel": 0.38405797052822416,
+    "boundary_f1": 0.20289855023902542,
+    "fragmentation": 1.4210526315789473,
+    "ece": 0.02527021747105937,
+    "brier": 0.035618533631861224
+  },
+  "bio_pred_legality": {
+    "name": "test_preds_single",
+    "n_tokens": 146484,
+    "orphan_I": 0,
+    "start_I": 0,
+    "out_of_range": 0,
+    "illegal_rate": 0.0
+  },
+  "multi_seed": [
+    {
+      "seed": 101,
+      "tok_f1_binary": 0.6248803283847981,
+      "tok_f1_bio": 0.6248803283847981,
+      "span_f1_exact": 0.10389610339805289,
+      "span_f1_relaxed": 0.3636363631371883,
+      "boundary_f1": 0.15584415534587995,
+      "best_epoch": 10
+    },
+    {
+      "seed": 202,
+      "tok_f1_binary": 0.6223643552916026,
+      "tok_f1_bio": 0.6223643552916026,
+      "span_f1_exact": 0.11297071079715866,
+      "span_f1_relaxed": 0.34728033422714066,
+      "boundary_f1": 0.17154811665465416,
+      "best_epoch": 8
+    },
+    {
+      "seed": 303,
+      "tok_f1_binary": 0.6247164303091106,
+      "tok_f1_bio": 0.6247164303091106,
+      "span_f1_exact": 0.15221987265044765,
+      "span_f1_relaxed": 0.38054968237464076,
+      "boundary_f1": 0.2241014794154714,
+      "best_epoch": 7
+    },
+    {
+      "seed": 404,
+      "tok_f1_binary": 0.636457148544417,
+      "tok_f1_bio": 0.636457148544417,
+      "span_f1_exact": 0.15948275812209237,
+      "span_f1_relaxed": 0.4267241374312853,
+      "boundary_f1": 0.21551724088047153,
+      "best_epoch": 5
+    },
+    {
+      "seed": 505,
+      "tok_f1_binary": 0.6324437577708187,
+      "tok_f1_bio": 0.6324437577708187,
+      "span_f1_exact": 0.15118790446919098,
+      "span_f1_relaxed": 0.39308855241631024,
+      "boundary_f1": 0.22462202973885215,
+      "best_epoch": 6
+    }
+  ],
+  "optuna_best_params": {
+    "lr": 2.2973534291601852e-05,
+    "model_dim": 384,
+    "n_enc_layers": 3,
+    "n_enc_heads": 8,
+    "dropout": 0.08715473514528545,
+    "weight_decay": 0.0002521769134561078,
+    "fusion_type": "residual",
+    "loss_mode": "hybrid",
+    "focal_gamma": 1.3530758574847759,
+    "hybrid_focal_weight": 0.3261121300816649,
+    "boundary_loss_weight": 0.6857511340891271
+  },
+  "decision_log": [
+    "[feat:attn_out_norm] LOO \u0394=+0.0300 \u2192 reported only, kept",
+    "[feat:attn_entropy] LOO \u0394=+0.0121 \u2192 reported only, kept",
+    "[feat:attn_val_norm] LOO \u0394=+0.0190 \u2192 reported only, kept",
+    "[feat:lookback_decay] LOO \u0394=+0.0017 \u2192 reported only, kept",
+    "[feat:attn_step_div] LOO \u0394=-0.0092 \u2192 reported only, kept",
+    "[feat:rollout_influence] LOO \u0394=+0.0183 \u2192 reported only, kept",
+    "[feat:attn_head_div] LOO \u0394=+0.0240 \u2192 reported only, kept",
+    "[fusion] winner = gated (composite=0.4450)",
+    "[loss] reference better \u2192 keep hybrid",
+    "[supervision] BIO retained",
+    "[boundary] head ON (production architecture; weight tuned by Optuna)"
+  ],
+  "bio_diagnostic": {
+    "O": 733108,
+    "B": 2262,
+    "I": 62660,
+    "total": 798030,
+    "frac_B": 0.002834479906770422,
+    "frac_I": 0.07851835144042205
+  },
+  "ckpt_path": "D:\\halludet\\artifacts\\v10_run\\halludet_v10_best.pt",
+  "paired_validation_bootstrap": {
+    "path": "D:\\halludet\\artifacts\\v10_run\\v10_paired_validation_bootstrap.json",
+    "status": "ok"
+  }
+}

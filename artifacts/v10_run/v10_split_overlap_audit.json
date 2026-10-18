@@ -1,0 +1,74 @@
+{
+  "coverage": {
+    "train": {
+      "records": 4405,
+      "with_id": 4405,
+      "with_source_id": 4405
+    },
+    "val": {
+      "records": 487,
+      "with_id": 487,
+      "with_source_id": 487
+    },
+    "test": {
+      "records": 900,
+      "with_id": 900,
+      "with_source_id": 900
+    }
+  },
+  "status": "ok",
+  "files": [
+    "D:\\halludet\\data\\processed\\qa_good_4405_train_filtered.jsonl",
+    "D:\\halludet\\data\\processed\\qa_good_487_eval_filtered.jsonl",
+    "D:\\halludet\\data\\processed\\qa_all_900_test_filtered.jsonl"
+  ],
+  "counts": {
+    "train": 4405,
+    "val": 487,
+    "test": 900
+  },
+  "generator_counts": {
+    "train": {
+      "gpt-4-0613": 732,
+      "gpt-3.5-turbo-0613": 709,
+      "mistral-7B-instruct": 723,
+      "llama-2-7b-chat": 741,
+      "llama-2-13b-chat": 751,
+      "llama-2-70b-chat": 749
+    },
+    "val": {
+      "gpt-4-0613": 79,
+      "gpt-3.5-turbo-0613": 80,
+      "mistral-7B-instruct": 80,
+      "llama-2-7b-chat": 81,
+      "llama-2-13b-chat": 83,
+      "llama-2-70b-chat": 84
+    },
+    "test": {
+      "gpt-4-0613": 150,
+      "gpt-3.5-turbo-0613": 150,
+      "mistral-7B-instruct": 150,
+      "llama-2-7b-chat": 150,
+      "llama-2-13b-chat": 150,
+      "llama-2-70b-chat": 150
+    }
+  },
+  "overlap": {
+    "train__val": {
+      "record_ids": [],
+      "source_ids": [],
+      "question_context_duplicates": []
+    },
+    "train__test": {
+      "record_ids": [],
+      "source_ids": [],
+      "question_context_duplicates": []
+    },
+    "val__test": {
+      "record_ids": [],
+      "source_ids": [],
+      "question_context_duplicates": []
+    }
+  },
+  "interpretation": "Overlap is reported from discovered JSONL metadata."
+}

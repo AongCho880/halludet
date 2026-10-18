@@ -1,0 +1,661 @@
+{
+  "status": "ok",
+  "split": "val",
+  "protocol_fingerprint": "786d9a3d3ffb718a",
+  "claim_fingerprint": "50969e4c19109119",
+  "bootstrap_reps": 1000,
+  "bootstrap_seed": 20260908,
+  "delta": {
+    "tok": 0.01,
+    "span": 0.03,
+    "alpha": 0.05
+  },
+  "interpretation": "Paired validation-response bootstrap: conditional uncertainty over THIS validation set. Not an independent population confidence interval, and not the seed floor.",
+  "feature_set": {
+    "active_sem": [
+      "attn_out_norm",
+      "attn_entropy",
+      "attn_val_norm",
+      "lookback_decay",
+      "attn_step_div"
+    ],
+    "active_struct": [
+      "rollout_influence",
+      "attn_head_div"
+    ],
+    "sem_dim": 3520,
+    "struct_dim": 23,
+    "note": "the grid feature set, NOT FINAL_ACTIVE_SEM: this is an architecture contrast, so the feature set is held fixed across it"
+  },
+  "refused": [],
+  "reference": {
+    "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_34.pt",
+    "label": "grid reference cell d384_l4_h8_concat (A1 trial 34), budget 12ep/p3 \u2014 MATCHED on budget, features, lr and every fixed knob, so the contrast is architecture alone",
+    "kind": "grid_reference_cell",
+    "budget_matched": true,
+    "feature_matched": true
+  },
+  "n_validation_responses": 487,
+  "validation_id_hash": "ccc38971731991344c7a6d57f28670a499d79864937a183af295b89c44876196",
+  "n_cells_evaluated": 12,
+  "architecture_trials": {
+    "33": {
+      "params": {
+        "model_dim": 384,
+        "n_enc_layers": 4,
+        "n_enc_heads": 8,
+        "fusion_type": "residual"
+      },
+      "condition": "d384_l4_h8_residual",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_33.pt",
+      "search_objective": 0.60890173360568,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6166609051388221,
+        "span_f1_exact": 0.15272727223190083,
+        "boundary_f1": 0.22909090859525952
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": 0.016854707385101197,
+          "ci95": [
+            0.002332620819288434,
+            0.03242971642602552
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.207,
+          "verdict": "non-zero, margin unresolved"
+        },
+        "span_f1_exact": {
+          "point": 0.0008235909924609874,
+          "ci95": [
+            -0.026038485610780603,
+            0.030789810513484145
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.958,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": -0.017958471474765536,
+          "ci95": [
+            -0.055913124618568046,
+            0.017625595348881442
+          ]
+        }
+      }
+    },
+    "20": {
+      "params": {
+        "model_dim": 512,
+        "n_enc_layers": 3,
+        "n_enc_heads": 8,
+        "fusion_type": "gated"
+      },
+      "condition": "d512_l3_h8_gated",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_20.pt",
+      "search_objective": 0.6160215670016691,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6238064285391639,
+        "span_f1_exact": 0.13382899578537472,
+        "boundary_f1": 0.18959107756955404
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": 0.009709183984759395,
+          "ci95": [
+            -0.005541095363392781,
+            0.02474570996757324
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.496,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": 0.0197218674389871,
+          "ci95": [
+            -0.00544938166092075,
+            0.04817722472833222
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.776,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": 0.021541359550939942,
+          "ci95": [
+            -0.011898472031719586,
+            0.05642819675740859
+          ]
+        }
+      }
+    },
+    "19": {
+      "params": {
+        "model_dim": 512,
+        "n_enc_layers": 3,
+        "n_enc_heads": 4,
+        "fusion_type": "cross_attn"
+      },
+      "condition": "d512_l3_h4_cross_attn",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_19.pt",
+      "search_objective": 0.6227601876710743,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6306554948225898,
+        "span_f1_exact": 0.1421143842585536,
+        "boundary_f1": 0.23223570141595357
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": 0.002860117701333542,
+          "ci95": [
+            -0.01596213287353014,
+            0.02175625792584747
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.702,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": 0.011436478965808211,
+          "ci95": [
+            -0.012811234042747414,
+            0.035620964120516
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.943,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": -0.021103264295459584,
+          "ci95": [
+            -0.05437624091616442,
+            0.009472002763702829
+          ]
+        }
+      }
+    },
+    "15": {
+      "params": {
+        "model_dim": 256,
+        "n_enc_layers": 5,
+        "n_enc_heads": 8,
+        "fusion_type": "cross_attn"
+      },
+      "condition": "d256_l5_h8_cross_attn",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_15.pt",
+      "search_objective": 0.6249566547774563,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6363914368110326,
+        "span_f1_exact": 0.1596958169917376,
+        "boundary_f1": 0.24714828847429485
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": -0.0028758242871093076,
+          "ci95": [
+            -0.018128300766712867,
+            0.01195752583602947
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.767,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": -0.006144953767375783,
+          "ci95": [
+            -0.03785663408242314,
+            0.023833672849695675
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.911,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": -0.036015851353800865,
+          "ci95": [
+            -0.07628660384484195,
+            1.0261486823640413e-05
+          ]
+        }
+      }
+    },
+    "23": {
+      "params": {
+        "model_dim": 512,
+        "n_enc_layers": 3,
+        "n_enc_heads": 8,
+        "fusion_type": "cross_attn"
+      },
+      "condition": "d512_l3_h8_cross_attn",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_23.pt",
+      "search_objective": 0.6272547977176415,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6337044529439236,
+        "span_f1_exact": 0.16479400699282498,
+        "boundary_f1": 0.22471910062555933
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": -0.00018884042000033574,
+          "ci95": [
+            -0.02155022833258596,
+            0.01959602442496874
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.621,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": -0.011243143768463165,
+          "ci95": [
+            -0.038064400342639436,
+            0.01564315778465878
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.911,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": -0.01358666350506535,
+          "ci95": [
+            -0.04791066065967782,
+            0.02279213991937351
+          ]
+        }
+      }
+    },
+    "24": {
+      "params": {
+        "model_dim": 512,
+        "n_enc_layers": 5,
+        "n_enc_heads": 4,
+        "fusion_type": "gated"
+      },
+      "condition": "d512_l5_h4_gated",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_24.pt",
+      "search_objective": 0.6280056572113819,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.637183848047783,
+        "span_f1_exact": 0.14897579093654312,
+        "boundary_f1": 0.22346368665321167
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": -0.003668235523859753,
+          "ci95": [
+            -0.022602996588891,
+            0.01557429810238007
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.642,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": 0.004575072287818699,
+          "ci95": [
+            -0.026885820765649632,
+            0.037572567138035244
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.914,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": -0.012331249532717692,
+          "ci95": [
+            -0.05256012783740324,
+            0.02415871852495862
+          ]
+        }
+      }
+    },
+    "31": {
+      "params": {
+        "model_dim": 512,
+        "n_enc_layers": 5,
+        "n_enc_heads": 8,
+        "fusion_type": "cross_attn"
+      },
+      "condition": "d512_l5_h8_cross_attn",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_31.pt",
+      "search_objective": 0.629605262657833,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6372311170804767,
+        "span_f1_exact": 0.15087040568996105,
+        "boundary_f1": 0.21663442890053838
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": -0.0037155045565534506,
+          "ci95": [
+            -0.02596965136969346,
+            0.017836420342014093
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.627,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": 0.002680457534400771,
+          "ci95": [
+            -0.02672306160748475,
+            0.0342363814580484
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.94,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": -0.005501991780044402,
+          "ci95": [
+            -0.04419618166929605,
+            0.038356892966772846
+          ]
+        }
+      }
+    },
+    "35": {
+      "params": {
+        "model_dim": 384,
+        "n_enc_layers": 4,
+        "n_enc_heads": 8,
+        "fusion_type": "cross_attn"
+      },
+      "condition": "d384_l4_h8_cross_attn",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_35.pt",
+      "search_objective": 0.629754814672576,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6310730326217645,
+        "span_f1_exact": 0.12290502743570911,
+        "boundary_f1": 0.20856610750987797
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": 0.0024425799021587924,
+          "ci95": [
+            -0.01581482847592756,
+            0.018306403805565866
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.718,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": 0.03064583578865271,
+          "ci95": [
+            -0.00041631452880351897,
+            0.062142738822055156
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.509,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": 0.0025663296106160083,
+          "ci95": [
+            -0.033779014446237744,
+            0.036548611852655434
+          ]
+        }
+      }
+    },
+    "26": {
+      "params": {
+        "model_dim": 512,
+        "n_enc_layers": 5,
+        "n_enc_heads": 4,
+        "fusion_type": "concat"
+      },
+      "condition": "d512_l5_h4_concat",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_26.pt",
+      "search_objective": 0.6328416104458738,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6336091052601547,
+        "span_f1_exact": 0.13572854241372745,
+        "boundary_f1": 0.20359281387054234
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": -9.349273623138199e-05,
+          "ci95": [
+            -0.02203597781847423,
+            0.022991531811627518
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.611,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": 0.017822320810634368,
+          "ci95": [
+            -0.019995935234731498,
+            0.057860093711848117
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.701,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": 0.007539623249951638,
+          "ci95": [
+            -0.03959704289299726,
+            0.06085856781757023
+          ]
+        }
+      }
+    },
+    "32": {
+      "params": {
+        "model_dim": 384,
+        "n_enc_layers": 4,
+        "n_enc_heads": 8,
+        "fusion_type": "gated"
+      },
+      "condition": "d384_l4_h8_gated",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_32.pt",
+      "search_objective": 0.6366997048309456,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6394024469231729,
+        "span_f1_exact": 0.14117647008817377,
+        "boundary_f1": 0.2117647053820146
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": -0.005886834399249641,
+          "ci95": [
+            -0.023650269954386564,
+            0.011921728899409434
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.628,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": 0.012374393136188044,
+          "ci95": [
+            -0.017014726927611287,
+            0.03997137327652378
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.889,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": -0.0006322682615206299,
+          "ci95": [
+            -0.030530001889843367,
+            0.030420143456493763
+          ]
+        }
+      }
+    },
+    "27": {
+      "params": {
+        "model_dim": 512,
+        "n_enc_layers": 5,
+        "n_enc_heads": 4,
+        "fusion_type": "cross_attn"
+      },
+      "condition": "d512_l5_h4_cross_attn",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_27.pt",
+      "search_objective": 0.6382475998001559,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6543087163313426,
+        "span_f1_exact": 0.14840989350049943,
+        "boundary_f1": 0.22614840940128483
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": -0.020793103807419278,
+          "ci95": [
+            -0.040344581597368895,
+            -0.0015913128394561367
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.136,
+          "verdict": "non-zero, margin unresolved"
+        },
+        "span_f1_exact": {
+          "point": 0.005140969723862382,
+          "ci95": [
+            -0.0261193097954791,
+            0.03647498836962499
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.925,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": -0.015015972280790851,
+          "ci95": [
+            -0.055618793998339335,
+            0.02494263178307565
+          ]
+        }
+      }
+    },
+    "9": {
+      "params": {
+        "model_dim": 256,
+        "n_enc_layers": 5,
+        "n_enc_heads": 4,
+        "fusion_type": "residual"
+      },
+      "condition": "d256_l5_h4_residual",
+      "checkpoint": "D:\\halludet\\artifacts\\v10_run\\architecture_only_trial_9.pt",
+      "search_objective": 0.6390894235401771,
+      "estimand": "checkpoint-level validation metrics",
+      "reference_point": {
+        "tok_f1": 0.6335156125239233,
+        "span_f1_exact": 0.15355086322436182,
+        "boundary_f1": 0.21113243712049398
+      },
+      "architecture_point": {
+        "tok_f1": 0.6413304189874546,
+        "span_f1_exact": 0.15725806401550305,
+        "boundary_f1": 0.22580645111200082
+      },
+      "reference_minus_architecture": {
+        "tok_f1": {
+          "point": -0.007814806463531276,
+          "ci95": [
+            -0.026617138151756002,
+            0.010973627877644375
+          ],
+          "delta": 0.01,
+          "fraction_within_delta": 0.563,
+          "verdict": "inconclusive"
+        },
+        "span_f1_exact": {
+          "point": -0.0037072007911412297,
+          "ci95": [
+            -0.03838111760658349,
+            0.03427274169809589
+          ],
+          "delta": 0.03,
+          "fraction_within_delta": 0.891,
+          "verdict": "inconclusive"
+        },
+        "boundary_f1": {
+          "point": -0.014674013991506835,
+          "ci95": [
+            -0.05774005402663768,
+            0.034403681568084446
+          ]
+        }
+      }
+    }
+  },
+  "summary_tok_f1": {
+    "equivalent": 0,
+    "different": 0,
+    "non_zero_margin_unresolved": 2,
+    "inconclusive": 10
+  }
+}

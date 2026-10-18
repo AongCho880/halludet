@@ -1,0 +1,53 @@
+{
+  "FROZEN": true,
+  "FINAL_CFG": {
+    "sem_dim": 3520,
+    "struct_dim": 23,
+    "n_active_sem": 5,
+    "n_active_struct": 2,
+    "N_CLASSES": 3,
+    "USE_BIO_TAGS": true,
+    "USE_BIO_FOCAL_CE": true,
+    "USE_SEMANTIC_TOWER": true,
+    "USE_STRUCTURAL_TOWER": true,
+    "HYBRID_CRF_WEIGHT": 1.0,
+    "HYBRID_FOCAL_WEIGHT": 0.3261121300816649,
+    "USE_BOUNDARY_HEAD": true,
+    "BOUNDARY_LOSS_WEIGHT": 0.6857511340891271,
+    "lr": 2.2973534291601852e-05,
+    "MODEL_DIM": 384,
+    "N_ENC_LAYERS": 3,
+    "N_ENC_HEADS": 8,
+    "DROPOUT": 0.08715473514528545,
+    "weight_decay": 0.0002521769134561078,
+    "FUSION_TYPE": "gated",
+    "LOSS_MODE": "hybrid",
+    "FOCAL_GAMMA": 1.3530758574847759
+  },
+  "FINAL_ACTIVE_SEM": [
+    "attn_out_norm",
+    "attn_entropy",
+    "attn_val_norm",
+    "lookback_decay",
+    "attn_step_div"
+  ],
+  "FINAL_ACTIVE_STRUCT": [
+    "rollout_influence",
+    "attn_head_div"
+  ],
+  "FINAL_SCHEMA_HASH": "2ba99582787a",
+  "BASELINE_SCHEMA_HASH": "2ba99582787a",
+  "decision_log": [
+    "[feat:attn_out_norm] LOO \u0394=+0.0300 \u2192 reported only, kept",
+    "[feat:attn_entropy] LOO \u0394=+0.0121 \u2192 reported only, kept",
+    "[feat:attn_val_norm] LOO \u0394=+0.0190 \u2192 reported only, kept",
+    "[feat:lookback_decay] LOO \u0394=+0.0017 \u2192 reported only, kept",
+    "[feat:attn_step_div] LOO \u0394=-0.0092 \u2192 reported only, kept",
+    "[feat:rollout_influence] LOO \u0394=+0.0183 \u2192 reported only, kept",
+    "[feat:attn_head_div] LOO \u0394=+0.0240 \u2192 reported only, kept",
+    "[fusion] winner = gated (composite=0.4450)",
+    "[loss] reference better \u2192 keep hybrid",
+    "[supervision] BIO retained",
+    "[boundary] head ON (production architecture; weight tuned by Optuna)"
+  ]
+}

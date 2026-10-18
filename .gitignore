@@ -1,0 +1,23 @@
+# Model weights: published as a GitHub release asset, not in git
+*.pt
+*.pth
+*.safetensors
+
+# RAGTruth data and everything derived from it (rebuilt by the notebooks)
+data/raw/*.jsonl
+data/processed/*.jsonl
+features/tokenized_*.json
+features/halludet_features/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/

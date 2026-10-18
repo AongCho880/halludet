@@ -1,0 +1,53 @@
+{
+  "split": "train",
+  "n_tokens_target": 40000,
+  "n_tokens": 40000,
+  "positives": 3668,
+  "seed": 777,
+  "feature_schema_hash": "2ba99582787a",
+  "statistic": "best single column, orientation-free token AUROC, mid-ranks",
+  "features": {
+    "attn_out_norm": {
+      "best_column_auroc": 0.7399984824310781,
+      "best_column": 410,
+      "location": "layer 12, head 26",
+      "median_column_auroc": 0.5367632590831122
+    },
+    "attn_entropy": {
+      "best_column_auroc": 0.7278630824165988,
+      "best_column": 325,
+      "location": "layer 10, head 5",
+      "median_column_auroc": 0.5316740361006114
+    },
+    "attn_val_norm": {
+      "best_column_auroc": 0.7268580306769834,
+      "best_column": 427,
+      "location": "layer 13, head 11",
+      "median_column_auroc": 0.535223972282276
+    },
+    "lookback_decay": {
+      "best_column_auroc": 0.7594213423557448,
+      "best_column": 454,
+      "location": "layer 14, head 6",
+      "median_column_auroc": 0.6500641413741515
+    },
+    "attn_step_div": {
+      "best_column_auroc": 0.757608420034263,
+      "best_column": 500,
+      "location": "layer 15, head 20",
+      "median_column_auroc": 0.5168919513138917
+    },
+    "rollout_influence": {
+      "best_column_auroc": 0.5049926359187673,
+      "best_column": 0,
+      "location": "single column",
+      "median_column_auroc": 0.5049926359187673
+    },
+    "attn_head_div": {
+      "best_column_auroc": 0.7199725344337469,
+      "best_column": 14,
+      "location": "layer 14",
+      "median_column_auroc": 0.5732795943048424
+    }
+  }
+}

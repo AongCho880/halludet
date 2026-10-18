@@ -1,0 +1,282 @@
+{
+  "title_under_test": "Signal-Bound, Not Architecture-Bound: Token-Level Limits of Frozen-Attention Features for Hallucination Detection",
+  "generated": "2026-09-18T22:00:17",
+  "protocol_fingerprint": "786d9a3d3ffb718a",
+  "claim_fingerprint": "50969e4c19109119",
+  "feature_schema_hash": "2ba99582787a",
+  "criteria": {
+    "C1_enumerated_unpruned_design": {
+      "status": "pass",
+      "n_designed": 36,
+      "n_completed": 36,
+      "n_failed_or_oom": 0,
+      "why": "enumerated grid, no pruner, failures recorded"
+    },
+    "C2_fresh_seed_floor": {
+      "status": "pass",
+      "n_seeds": 18,
+      "tok_f1_sd": 0.008300694927389968,
+      "span_f1_ex_sd": 0.013793926032761684,
+      "source": "claim_arms_v10.db:A2_varcomp",
+      "why": "no legacy floor is substituted anywhere; a missing v10 study stays missing"
+    },
+    "C3_variance_components": {
+      "status": "pass",
+      "sigma_arch": 0.0005858658067580673,
+      "sigma_seed": 0.008300694927389968,
+      "ratio": 0.07058033235565306,
+      "ratio_ci": [
+        0.0,
+        0.7582604935499287
+      ],
+      "why": "architecture variance is not separable from seed variance"
+    },
+    "C4_equivalence_to_reference": {
+      "status": "insufficient",
+      "n_equivalent": 0,
+      "n_different": 0,
+      "n_inconclusive": 6,
+      "delta_tok": 0.01,
+      "why": "at least one cell separates from the reference, or none could be established as equivalent"
+    },
+    "C5_cross_family": {
+      "status": "pass",
+      "n_mechanisms_tested": 5,
+      "separating": [],
+      "why": "no context-mixing mechanism separates from the reference"
+    },
+    "C6_lr_fairness": {
+      "status": "pass",
+      "sd_ratio_tuned_over_fixed": 0.7944395045125681,
+      "why": "per-architecture lr tuning does not widen the band"
+    },
+    "C7_null_holds_decoding_free": {
+      "status": "pass",
+      "sigma_arch_ap": 0.0,
+      "sigma_seed_ap": 0.018918933778637632,
+      "ratio": 0.0,
+      "ratio_ci": [
+        0.0,
+        0.0
+      ],
+      "ap_range_single_seed_grid": 0.07450258997631043,
+      "range_within_delta_ap": false,
+      "delta_ap": 0.02,
+      "criterion": "AP variance components from A2 (corrected 2026-09-15; was grid range <= delta_ap)",
+      "why": "on AP, a metric decoding cannot move, architecture variance is not separable from seed variance"
+    },
+    "C8_signal_ceiling_H2": {
+      "status": "pass",
+      "verdict": "supported",
+      "why": "at a channel AUROC of 0.78 \u2014 the configured level nearest the best real feature (lookback_decay, 0.7594 on train) \u2014 the frozen architecture gains +0.2279 TokF1, beyond the 0.01 margin. The readout can exploit better signal at the quality the real features supply, so the plateau is a property of the features.",
+      "delta_at_real_feature_quality": 0.2279193397373669,
+      "delta_at_top_level": 0.1444823443232215,
+      "internal_validity_pass": true
+    },
+    "C9_supporting_signal_evidence": {
+      "status": "pass",
+      "column_redundancy": 0.02,
+      "controls_plausible": true,
+      "signal_destroying_controls": {
+        "permuted_across": 0.0013046314323113106,
+        "noise_features": 0.020891508845444853
+      },
+      "response_level_share_of_signal": 0.5360166307127646,
+      "permuted_within_tok_f1": 0.4273235714336189,
+      "data_bound": false,
+      "data_bound_scope": "token",
+      "why": "columns are redundant, the two signal-destroying controls (permuted_across, noise_features) sit at or below the trivial floor, and token-level data scaling is flat. permuted_within is NOT at the floor: 54% of the above-floor score survives position scrambling, i.e. is response-level detection \u2014 report it. Span-level scaling is not covered by this criterion."
+    },
+    "C10_single_test_contact_after_freeze": {
+      "status": "pass",
+      "test_decoded_f1": 0.5837187198040465,
+      "test_max_f1_any_threshold": 0.5709606370362004,
+      "why": "the test split is read once, after the configuration is frozen"
+    }
+  },
+  "H1_not_architecture_bound": "INSUFFICIENT EVIDENCE",
+  "H2_signal_bound": "SUPPORTED",
+  "title_verdict": "NOT YET SUPPORTED \u2014 at least one criterion has insufficient evidence (see the [MISS] rows); use the hedged wording",
+  "scope_note": "Span-level metrics are recorded throughout but are never used as claim evidence: the v10 span seed floor is reported in C2.span_f1_ex_sd and is far too wide for the deltas involved. The title's scope word 'token-level' is therefore enforced by construction, not by assertion.",
+  "safe_wording_if_not_supported": "Within the tested model family, architecture effects on token-level F1 were not separable from seed noise and a better signal moved the same architecture strongly, which is consistent with a signal-bound interpretation; equivalence within the pre-registered margin could not be established with the available seeds.",
+  "hedged_title_adopted": "Signal-bound rather than architecture-bound? Token-level limits of frozen-attention features for hallucination detection",
+  "title_decision": "2026-09-17: keep 3 seeds per cell and use hedged wording; C4 (TOST equivalence) is under-powered at this seed count.",
+  "provenance": {
+    "working_dir": "D:\\halludet\\artifacts\\v10_run",
+    "files": {
+      "ablation_v10.db": {
+        "bytes": 94208,
+        "sha256": "91e3580a4d5523c2d33b2d6a91a74497a6c75015f75895f1fd7f1fae18b8c361",
+        "mtime": "2026-09-13T02:26:54"
+      },
+      "architecture_only_v10.db": {
+        "bytes": 180224,
+        "sha256": "6653ce77a3ca44eedf7c18433bf2af74ba27d4076a1509566d9694e9ee3cbf25",
+        "mtime": "2026-09-12T17:55:34"
+      },
+      "architecture_only_v10_band.json": {
+        "bytes": 4964,
+        "sha256": "f7e3c58e02ec3a7859b21773ad0140fe860dbc72772e7f4c83b034b325a8359f",
+        "mtime": "2026-09-17T15:48:18"
+      },
+      "architecture_only_v10_summary.json": {
+        "bytes": 24514,
+        "sha256": "a0cc18df3df584bdef2b105ddb493f1e31f9ef49c7a53aefc366f3dbb20b5f83",
+        "mtime": "2026-09-17T15:48:18"
+      },
+      "capacity_anchor_v10.db": {
+        "bytes": 20480,
+        "sha256": "bb35315015230be85a25fad478a3bf8b416cb7d604a4d577f0d62bdcb6738c3e",
+        "mtime": "2026-09-13T10:36:57"
+      },
+      "capacity_anchor_v10.json": {
+        "bytes": 924,
+        "sha256": "f75221802e9442ad0e6c70fbac39d6f0b478256d30316b280ff9b75ee36ed18e",
+        "mtime": "2026-09-18T16:37:46"
+      },
+      "claim_arms_v10.db": {
+        "bytes": 69632,
+        "sha256": "5f6c78b6a7ee0b92d3f8a438407fbf9c9071786581f109765d78b53e47285757",
+        "mtime": "2026-09-18T21:57:26"
+      },
+      "loo_deltas_v10b_v4.json": {
+        "bytes": 1436,
+        "sha256": "e292af27f351b3f6df6bebb9bccaed269c9cf13a462716f6f05da07bd7e7d737",
+        "mtime": "2026-09-16T08:29:16"
+      },
+      "multi_seed_v10.db": {
+        "bytes": 8192,
+        "sha256": "3fe04938f70d2c43d13b448d825bf3e852d8da703775b444d96f4cae1999c26d",
+        "mtime": "2026-09-15T15:07:16"
+      },
+      "optuna_v10.db": {
+        "bytes": 200704,
+        "sha256": "46628c7a7ce1088f52098990e4184b4ccb60a4e8b85b63df42990529a31985c4",
+        "mtime": "2026-09-12T02:04:36"
+      },
+      "optuna_v10_topk.json": {
+        "bytes": 7285,
+        "sha256": "8e84f65efa74636536c8b48afb0e87edea0c219d914d5c80dd53f50c38d63326",
+        "mtime": "2026-09-17T15:48:18"
+      },
+      "v10_ablation_final_cfg.json": {
+        "bytes": 21562,
+        "sha256": "a5ea11197be61734608494b03819ef33be6c104cbecef8a491be8a726f20df5f",
+        "mtime": "2026-09-18T16:37:46"
+      },
+      "v10_budget_adequacy.json": {
+        "bytes": 3365,
+        "sha256": "fe3d0b06fa4e80c35bb1fb0d6a0b2d2335353a831e139552440db63a7ce605d3",
+        "mtime": "2026-09-18T20:11:21"
+      },
+      "v10_capacity_claim_budget.json": {
+        "bytes": 7753,
+        "sha256": "b2857b1ae5fed4e4eea963b16d9fc681a21033cdb44b3a7a4fc6579976877faa",
+        "mtime": "2026-09-18T20:11:20"
+      },
+      "v10_claim_analysis.json": {
+        "bytes": 27581,
+        "sha256": "a12088d91c51c12db8b980032b6df2f6f6368499e51e3c0f39dc35a82f29260a",
+        "mtime": "2026-09-18T21:57:27"
+      },
+      "v10_claim_protocol.json": {
+        "bytes": 4456,
+        "sha256": "2abcfe0e9a835e14bad376b2c12fe696215050d046824415bc76a4b263afa1f0",
+        "mtime": "2026-09-17T15:47:32"
+      },
+      "v10_claim_report.json": {
+        "bytes": 10332,
+        "sha256": "68a460ba5f5d56d8ef06ad5a0d7b6774024b0c486759e675c2d094e45dee5c8a",
+        "mtime": "2026-09-16T08:29:07"
+      },
+      "v10_data_scaling.json": {
+        "bytes": 1598,
+        "sha256": "60b2516c4950f247d572937ca135ca6e3a7334c335ddce8ad23b1448686e6031",
+        "mtime": "2026-09-18T21:57:26"
+      },
+      "v10_experiment_summary.json": {
+        "bytes": 5523,
+        "sha256": "5c3fb567315e9ba7aba6d438285cf35f55a26fbebdc7f9a028aa58598b70722e",
+        "mtime": "2026-09-16T08:29:14"
+      },
+      "v10_family_comparison.json": {
+        "bytes": 7757,
+        "sha256": "3277df3662d26ffb13efa0d20e74578a2b1b80a41e1015a43c6ee4af8c83bb6b",
+        "mtime": "2026-09-18T16:49:25"
+      },
+      "v10_final_cfg.json": {
+        "bytes": 1804,
+        "sha256": "18a9cee8164d2a8fde892e39138a382d9eb51d00faabba38ee882c2ce4525896",
+        "mtime": "2026-09-17T15:48:18"
+      },
+      "v10_instrument_panel.json": {
+        "bytes": 6611,
+        "sha256": "759cbfa1aa2ab8c1af68e83c7fb852be9862e233bb5f34aea5afde6e73c97d74",
+        "mtime": "2026-09-18T22:00:17"
+      },
+      "v10_lr_fairness.json": {
+        "bytes": 1993,
+        "sha256": "f910520f8af15c6557fd781a6f53cf46605a785de4d3272abf45bbf184b4afc9",
+        "mtime": "2026-09-18T16:49:25"
+      },
+      "v10_paired_validation_bootstrap.json": {
+        "bytes": 20277,
+        "sha256": "13c46258147da6c5b8d0a17571fe17b80e8edc1672e38d2d0b65f0c00b9cb65f",
+        "mtime": "2026-09-18T16:48:25"
+      },
+      "v10_protocol.json": {
+        "bytes": 4197,
+        "sha256": "7a61803ed93eaa9aa88d07a1d372af5e34eb399439160bde05f637ee2d619a12",
+        "mtime": "2026-09-17T15:47:05"
+      },
+      "v10_random_controls.json": {
+        "bytes": 1144,
+        "sha256": "9fd6c7fcd8d268fe9a4181b0b5145ad66c6f590437fa2516510a6b0611e6ceb8",
+        "mtime": "2026-09-18T21:57:26"
+      },
+      "v10_real_feature_auroc.json": {
+        "bytes": 1612,
+        "sha256": "bfa12ca5ab9daf938d5e0f7340de3a81e96b75c27ac5bc7cabeef5818d1207b9",
+        "mtime": "2026-09-18T20:11:36"
+      },
+      "v10_signal_dimension.json": {
+        "bytes": 3553,
+        "sha256": "3bef7d02b1be98530f0ab7a42456cdbf4bb15947c22d62b351a87eb3f369c5ba",
+        "mtime": "2026-09-18T21:57:26"
+      },
+      "v10_signal_headroom.json": {
+        "bytes": 7279,
+        "sha256": "54d560b7913bc2fbd0acefa684e06dbd15f9f4f31ffa94eaaf633b0175d89858",
+        "mtime": "2026-09-18T20:11:36"
+      },
+      "v10_signal_headroom_stability.json": {
+        "bytes": 1365,
+        "sha256": "5141235f065881e9771a9ec963a70ca47d933c8e344ef3393b7b62759b2f3404",
+        "mtime": "2026-09-18T21:57:26"
+      },
+      "v10_split_overlap_audit.json": {
+        "bytes": 1766,
+        "sha256": "acba0b68a4886074d685e773b83aac3895bc72b55f02c89b5acf5cd8de8b7356",
+        "mtime": "2026-09-17T15:47:08"
+      },
+      "v10_uncertainty_summary.json": {
+        "bytes": 4487,
+        "sha256": "684f3a7728da9208cb5fa6b1fb439bd2202bf67153c217eb8c9c59eb6f69dd78",
+        "mtime": "2026-09-18T16:37:47"
+      }
+    },
+    "environment": {
+      "python": "3.12.10",
+      "torch": "2.13.0+cu132",
+      "numpy": "2.5.2",
+      "cuda_device": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    "dataset": {
+      "feature_root": "D:\\halludet\\features\\halludet_features",
+      "schema_hash": "2ba99582787a",
+      "n_train": 4405,
+      "n_val": 487,
+      "n_test": 900
+    }
+  }
+}

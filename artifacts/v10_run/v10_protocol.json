@@ -1,0 +1,276 @@
+{
+  "fingerprint": "786d9a3d3ffb718a",
+  "config": {
+    "version": "v10",
+    "feature_schema_hash": "2ba99582787a",
+    "feature_registry": {
+      "attn_out_norm": 704,
+      "attn_entropy": 704,
+      "attn_val_norm": 704,
+      "lookback_decay": 704,
+      "attn_step_div": 704,
+      "attn_head_div": 22,
+      "rollout_influence": 1
+    },
+    "semantic_features": [
+      "attn_out_norm",
+      "attn_entropy",
+      "attn_val_norm",
+      "lookback_decay",
+      "attn_step_div"
+    ],
+    "structural_features": [
+      "rollout_influence",
+      "attn_head_div"
+    ],
+    "use_bio_tags": true,
+    "use_boundary_head": true,
+    "model_dim": 512,
+    "encoder_layers": 4,
+    "encoder_heads": 8,
+    "max_seq_len": 1024,
+    "seed": 42,
+    "optuna_trials": 50,
+    "optuna_max_epochs": 25,
+    "optuna_patience": 5,
+    "architecture_search_trials": 36,
+    "architecture_search_max_epochs": 12,
+    "architecture_search_patience": 3,
+    "ablation_epochs": 20,
+    "ablation_patience": 4,
+    "anchor_epochs": 20,
+    "anchor_patience": 4,
+    "final_max_epochs": 25,
+    "final_patience": 10,
+    "multiseed_patience": 4,
+    "multiseed_seeds": [
+      42,
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "architecture_grid_mode": "factorial",
+    "architecture_grid_cells": [
+      [
+        256,
+        3,
+        4,
+        "gated"
+      ],
+      [
+        256,
+        3,
+        4,
+        "residual"
+      ],
+      [
+        256,
+        3,
+        4,
+        "concat"
+      ],
+      [
+        256,
+        3,
+        4,
+        "cross_attn"
+      ],
+      [
+        256,
+        3,
+        8,
+        "gated"
+      ],
+      [
+        256,
+        3,
+        8,
+        "residual"
+      ],
+      [
+        256,
+        3,
+        8,
+        "concat"
+      ],
+      [
+        256,
+        3,
+        8,
+        "cross_attn"
+      ],
+      [
+        256,
+        5,
+        4,
+        "gated"
+      ],
+      [
+        256,
+        5,
+        4,
+        "residual"
+      ],
+      [
+        256,
+        5,
+        4,
+        "concat"
+      ],
+      [
+        256,
+        5,
+        4,
+        "cross_attn"
+      ],
+      [
+        256,
+        5,
+        8,
+        "gated"
+      ],
+      [
+        256,
+        5,
+        8,
+        "residual"
+      ],
+      [
+        256,
+        5,
+        8,
+        "concat"
+      ],
+      [
+        256,
+        5,
+        8,
+        "cross_attn"
+      ],
+      [
+        512,
+        3,
+        4,
+        "gated"
+      ],
+      [
+        512,
+        3,
+        4,
+        "residual"
+      ],
+      [
+        512,
+        3,
+        4,
+        "concat"
+      ],
+      [
+        512,
+        3,
+        4,
+        "cross_attn"
+      ],
+      [
+        512,
+        3,
+        8,
+        "gated"
+      ],
+      [
+        512,
+        3,
+        8,
+        "residual"
+      ],
+      [
+        512,
+        3,
+        8,
+        "concat"
+      ],
+      [
+        512,
+        3,
+        8,
+        "cross_attn"
+      ],
+      [
+        512,
+        5,
+        4,
+        "gated"
+      ],
+      [
+        512,
+        5,
+        4,
+        "residual"
+      ],
+      [
+        512,
+        5,
+        4,
+        "concat"
+      ],
+      [
+        512,
+        5,
+        4,
+        "cross_attn"
+      ],
+      [
+        512,
+        5,
+        8,
+        "gated"
+      ],
+      [
+        512,
+        5,
+        8,
+        "residual"
+      ],
+      [
+        512,
+        5,
+        8,
+        "concat"
+      ],
+      [
+        512,
+        5,
+        8,
+        "cross_attn"
+      ],
+      [
+        384,
+        4,
+        8,
+        "gated"
+      ],
+      [
+        384,
+        4,
+        8,
+        "residual"
+      ],
+      [
+        384,
+        4,
+        8,
+        "concat"
+      ],
+      [
+        384,
+        4,
+        8,
+        "cross_attn"
+      ]
+    ],
+    "architecture_fixed_lr": 0.0001,
+    "architecture_fixed_wd": 0.0001
+  }
+}
