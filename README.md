@@ -77,18 +77,6 @@ The pipeline has five stages.
 | *attn-head-div* | Structural, per layer | How differently the heads of one layer attend at the same token |
 | *rollout-influence* | Structural, per token | How much later positions draw on a token when attention is traced through every layer |
 
-The code and the result files keep the feature identifiers of the recorded run, so that every file still matches its hash in `MANIFEST.json`. The correspondence is:
-
-| Identifier in code and results | Name in the paper |
-|---|---|
-| `key_avg` | *attn-out-norm* |
-| `query_entropy` | *attn-entropy* |
-| `infoflow_norm` | *attn-val-norm* |
-| `lookback_distweighted` | *lookback-decay* |
-| `attention_drift` | *attn-step-div* |
-| `head_disagreement_jsd` | *attn-head-div* |
-| `hcs_rollout` | *rollout-influence* |
-
 ## Results
 
 ### Held-out test split
